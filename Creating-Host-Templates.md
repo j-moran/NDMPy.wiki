@@ -1,5 +1,5 @@
 ## Base Creation
-Inside your device config file you will be setting up the various device defaults for each of the types of devices that you plan to use. This can be changed in the future as you add new device types into your environment or changes need to be made to a specific type.
+Inside your device template config file you will be setting up the various device defaults for each of the types of devices that you plan to use. This can be changed in the future as you add new device types into your environment or changes need to be made to a specific type.
 
 An example device template looks like the following:
 ```
