@@ -1,3 +1,4 @@
+## Base Creation
 Inside your device config file you will be setting up the various device defaults for each of the types of devices that you plan to use. This can be changed in the future as you add new device types into your environment or changes need to be made to a specific type.
 
 An example device template looks like the following:
@@ -25,6 +26,8 @@ There are a number of things for us to look at here:
 - We make sure that we have notifications enabled.
 - At the bottom we have to make sure that register is set to 0 so that Nagios does not think that this is a live machine and throws an error because of it.
 
+## Nested Templates
+
 When creating a new host type we can also nest templates. So, if we needed to add additional settings to a different type of device we can do so by creating a new device template that looks like this:
 ```
 define host {
@@ -36,6 +39,8 @@ define host {
 - The first line `use base_host` will use all the settings of the base_host template
 - We then assign a new name to the new template
 - We also add new devices that use this template to the windows-servers groups
+
+## Device Configuration
 
 Once we have a template set up we can create a device configuration. This can easily be done using the NDMPy utility, but I will also include it here in case anything needs to be done manually.
 
@@ -51,5 +56,3 @@ register 1
 - Here we assign it a name and then the address where Nagios can locate it. This can either be the direct IP address, or, assuming DNS settings are set up properly in your environment, this can be the FQDN of your device.
 - We then tell the device config which template to use. In this case we are using our `base_windows_server` template.
 - We then use the register setting to let Nagios know that the device is ready to be monitored.
-
-We will talk about setting up services next.
