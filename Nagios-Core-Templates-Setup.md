@@ -21,5 +21,16 @@ cfg_file=/usr/local/nagios/etc/host_templates.cfg
 
 These make sure that Nagios knows where to look for the files.
 
+You can copy your filepaths into this file using the following commands. Just substitute your filenames for the ones in the example:
+
+EXAMPLE:
+```
+echo '# Custom config files' >> /usr/local/nagios/etc/nagios.cfg
+echo cfg_file=/usr/local/nagios/etc/host_templates.cfg >> /usr/local/nagios/etc/nagios.cfg
+echo cfg_file=/usr/local/nagios/etc/service_templates.cfg >> /usr/local/nagios/etc/nagios.cfg
+```
+
 ## Setup Continued...
-[Setting Up Host Templates](https://github.com/j-moran/NDMPy/wiki/Creating-Host-Templates)
+From here we need to continue setting up our host and service templates for use later.
+[Host Template Setup]()
+[Service Template Setup]()
