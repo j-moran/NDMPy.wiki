@@ -32,5 +32,7 @@ echo cfg_file=/usr/local/nagios/etc/service_templates.cfg >> /usr/local/nagios/e
 
 ## Setup Continued...
 From here we need to continue setting up our host and service templates for use later.
+
 [Host Template Setup]()
+
 [Service Template Setup]()
