@@ -11,12 +11,12 @@ We can use the following commands to create the two new files that you will need
 
 `cd /usr/local/nagios/etc`
 
-`touch device_defaults.cfg custom_services.cfg`
+`touch host_templates.cfg service_templates.cfg`
 
 Inside nagios.cfg you would have lines like:
 ```
-cfg_file=/usr/local/nagios/etc/custom_services.cfg
-cfg_file=/usr/local/nagios/etc/device_defaults.cfg
+cfg_file=/usr/local/nagios/etc/service_templates.cfg
+cfg_file=/usr/local/nagios/etc/host_templates.cfg
 ```
 
 These make sure that Nagios knows where to look for the files.
