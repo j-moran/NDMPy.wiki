@@ -28,6 +28,14 @@ There are a number of things for us to look at here:
 
 Additional settings and options can be added as you see fit. They are outlined inside the Nagios Core documentation ([Object Definitions](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html)).
 
+### Required Fields
+There are a few items that are required for a host to be valid. They are:
+- Host Name (host_name)
+- IP Address or FQDN (address)
+- Max attempts to run check command (max_check_attempts)
+- Time period in which to check (check_period)
+- Time period in which to notify (notification_period)
+
 ## Nested Templates
 
 When creating a new host type we can also nest templates. So, if we needed to add additional settings to a different type of device we can do so by creating a new device template that looks like this:
