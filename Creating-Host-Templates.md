@@ -36,6 +36,17 @@ There are a few items that are required for a host to be valid. They are:
 - Time period in which to check (check_period)
 - Time period in which to notify (notification_period)
 
+### Host Groups
+It is also recommended to create groups for your hosts to be apart of. In Nagios these are simply called hostgroups. These allow for sorting inside the application and can make your life easier later when it comes to reporting. They are not required, but if you are going to use them then you will need to create a file and add that to your `nagios.cfg` file.
+
+An example file could be called `hostgroups.cfg` and would probably be best located in:
+
+`/usr/local/nagios/etc/objects/hostgroups.cfg`
+
+An easy command for adding this to your `nagios.cfg` file is:
+
+`echo cfg_file=/usr/local/nagios/etc/objects/hostgroups.cfg >> /usr/local/nagios/etc/nagios.cfg`
+
 ## Nested Templates
 
 When creating a new host type we can also nest templates. So, if we needed to add additional settings to a different type of device we can do so by creating a new device template that looks like this:
