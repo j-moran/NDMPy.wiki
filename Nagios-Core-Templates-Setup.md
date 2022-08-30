@@ -1,11 +1,5 @@
 Templates are used as a way to save yourself time and energy when setting up new devices inside Nagios. NDMPy makes use of these templates in order to further simplify the creating and managing of device configurations on your system.
 
-## Setting Up Nagios User
-- Create Nagios Management user
-- Add user to Nagios Group
-- Add user to sudoers file for minor commands
-- Create SSH keys for user (For later update of NDMPy)
-
 ## Configuring the template files
 Your templates can be placed anywhere as long as they are declared in the nagios.cfg file. I would recommend setting up your own services file and a separate file for your base machine templates. An example location for these files could be:
 
