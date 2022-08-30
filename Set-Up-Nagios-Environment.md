@@ -9,7 +9,7 @@
 
 - Add user to sudoers file for minor commands
 
-`echo "[YOUR USERNAME HERE] ALL=(ALL) /bin/systemctl restart nagios.service" > /etc/sudoers.d/nagios`
+`echo "[YOUR USERNAME HERE] ALL=(ALL) NOPASSWD: /bin/systemctl restart nagios.service" > /etc/sudoers.d/nagios`
 
 - Create SSH keys for user (For later update of NDMPy)
 - Add Sticky Bit to directories
