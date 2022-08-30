@@ -6,6 +6,7 @@
 2. Install Paramiko via Pip
     - `pip install paramiko`
 3. Download the latest release of NDMPy from [here](https://github.com/j-moran/NDMPy/releases)
+4. Extract NDMPy to whichever location you would like to run it from.
 
 ### Configuring Your Setup for Management
 1. Start [here](https://github.com/j-moran/NDMPy/wiki/1.-Set-Up-Nagios-Environment) to set up your Nagios environment
