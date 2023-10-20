@@ -8,7 +8,7 @@
 3. Download the latest release of NDMPy from [here](https://github.com/j-moran/NDMPy/releases)
 4. Extract NDMPy to whichever location you would like to run it from.
 
-## If using Python 3.12
+#### If using Python 3.12
 5. Install setuptools
     - `pip install setuptools`
 
